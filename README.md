@@ -46,6 +46,7 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [Fitbit Smart Wake: how it works](https://ami3466.github.io/groggybye/fitbit-smart-wake.html)
 - [Does the Apple Watch alarm wake you in light sleep?](https://ami3466.github.io/groggybye/apple-watch-light-sleep-alarm.html)
 - [Does the Oura Ring have a smart alarm?](https://ami3466.github.io/groggybye/oura-smart-alarm.html)
+- [Does the Polar Loop have an alarm?](https://ami3466.github.io/groggybye/polar-loop-alarm.html)
 - [Does the Amazfit Helio Strap have a smart alarm?](https://ami3466.github.io/groggybye/amazfit-helio-strap-smart-alarm.html)
 - [Smart alarms on WHOOP, Garmin Cirqa, Fitbit Air and other screenless bands](https://ami3466.github.io/groggybye/screenless-bands-smart-alarm.html)
 - [Light-sleep alarm apps, by what you own](https://ami3466.github.io/groggybye/light-sleep-alarm-apps.html)
