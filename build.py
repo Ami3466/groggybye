@@ -9,7 +9,7 @@ header a{color:#fff;text-decoration:none}header .n{font-weight:600;margin-right:
 h2{color:#fff;font-size:1.4rem;margin:44px 0 10px}a{color:#9aa3ff}.cta{display:inline-block;margin:14px 0}.cta img{height:56px;display:block}
 table{width:100%;border-collapse:collapse;margin:18px 0}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid #23263a;vertical-align:top}th{color:#fff}
 .shot{display:block;margin:34px auto;width:280px;max-width:100%;border-radius:28px;border:1px solid #23263a}video{display:block;margin:34px auto;width:320px;max-width:100%;border-radius:24px;border:1px solid #23263a}
-li{margin:8px 0}footer{margin-top:70px;padding-top:22px;padding-bottom:50px;color:#8d91a8;font-size:16px;border-top:1px solid #23263a}'''
+li{margin:8px 0}footer{margin-top:70px;padding-top:22px;padding-bottom:50px;color:#8d91a8;font-size:16px;border-top:1px solid #23263a}@media(max-width:640px){table{display:block;overflow-x:auto}}'''
 CTA=f'<a class="cta" href="{AS}"><img src="img/app-store-badge.svg" alt="Download GroggyBye on the App Store"></a>'
 VID='<video controls playsinline preload="metadata" poster="img/poster.jpg" src="img/groggybye-demo.mp4"></video>' if os.path.exists('docs/img/groggybye-demo.mp4') else '<img class="shot" src="img/morning-report.webp" alt="GroggyBye morning report with sleep stages and heart rate">'
 P=[]

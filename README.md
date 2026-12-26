@@ -4,7 +4,15 @@ A free iPhone alarm that reads live heart rate from a WHOOP, Garmin or Bluetooth
 
 **[Download on the App Store](https://apps.apple.com/us/app/groggybye-light-sleep-alarm/id6839351678)** · [Website](https://ami3466.github.io/groggybye/) · [Press kit](https://ami3466.github.io/groggybye/press.html)
 
-<img src="docs/img/morning-report.webp" width="260" alt="Morning report with sleep stages and heart rate">
+<img src="docs/img/groggybye-demo.gif" width="300" alt="A demo night in GroggyBye: heart rate, sleep stages and the alarm"> <img src="docs/img/morning-report.webp" width="260" alt="Morning report with sleep stages and heart rate">
+
+## How it works
+
+1. You pick the earliest and the latest time you want to wake.
+2. The app reads your heart rate over Bluetooth while you sleep and estimates your sleep stage on the phone.
+3. It rings at a light-sleep moment in your window. If none comes, it rings at the latest time.
+
+No wearable at hand? Open **Devices** and tap **Run a demo night**. It takes about two and a half minutes.
 
 ## Needs
 
@@ -15,9 +23,42 @@ Apple Watch and smart rings such as Oura do not work with it.
 
 ## Guides
 
-- [WHOOP as a light-sleep alarm](https://ami3466.github.io/groggybye/whoop-light-sleep-alarm.html)
-- [Garmin as a light-sleep alarm](https://ami3466.github.io/groggybye/garmin-light-sleep-alarm.html)
+### Set up your device
+
+- [Use a WHOOP as a light-sleep alarm on iPhone](https://ami3466.github.io/groggybye/whoop-light-sleep-alarm.html)
+- [Use a Garmin watch as a light-sleep alarm on iPhone](https://ami3466.github.io/groggybye/garmin-light-sleep-alarm.html)
+- [Can you sleep with a Polar H10?](https://ami3466.github.io/groggybye/polar-h10-sleep.html)
+- [Can you use a Polar Verity Sense for sleep?](https://ami3466.github.io/groggybye/polar-verity-sense-sleep.html)
+- [Which wearables broadcast heart rate over Bluetooth?](https://ami3466.github.io/groggybye/compatible-devices.html)
+- [WHOOP Heart Rate Broadcast not working: what to check](https://ami3466.github.io/groggybye/whoop-heart-rate-broadcast-not-working.html)
+- [Broadcast heart rate from a Garmin, by model](https://ami3466.github.io/groggybye/garmin-broadcast-heart-rate.html)
+
+### Smart alarms by brand
+
+- [Does WHOOP have a smart alarm?](https://ami3466.github.io/groggybye/whoop-smart-alarm.html)
+- [Which Garmin watches have a smart wake alarm?](https://ami3466.github.io/groggybye/garmin-smart-wake.html)
+- [Fitbit Smart Wake: how it works](https://ami3466.github.io/groggybye/fitbit-smart-wake.html)
+- [Does the Apple Watch alarm wake you in light sleep?](https://ami3466.github.io/groggybye/apple-watch-light-sleep-alarm.html)
+- [Does the Oura Ring have a smart alarm?](https://ami3466.github.io/groggybye/oura-smart-alarm.html)
+- [Does the Amazfit Helio Strap have a smart alarm?](https://ami3466.github.io/groggybye/amazfit-helio-strap-smart-alarm.html)
+- [Smart alarms on WHOOP, Garmin Cirqa, Fitbit Air and other screenless bands](https://ami3466.github.io/groggybye/screenless-bands-smart-alarm.html)
+- [Light-sleep alarm apps, by what you own](https://ami3466.github.io/groggybye/light-sleep-alarm-apps.html)
+- [Sleep Cycle, AutoSleep, Pillow, RISE and GroggyBye compared](https://ami3466.github.io/groggybye/smart-alarm-apps-compared.html)
+
+### Alarm problems
+
+- [iPhone alarm not going off: what to check](https://ami3466.github.io/groggybye/iphone-alarm-not-going-off.html)
+- [Does an iPhone alarm sound in silent mode?](https://ami3466.github.io/groggybye/iphone-alarm-silent-mode.html)
+- [WHOOP alarm not waking you up: what to try](https://ami3466.github.io/groggybye/whoop-alarm-not-waking-you.html)
+
+### Sleep and waking up
+
 - [Does waking in light sleep help? What the studies say](https://ami3466.github.io/groggybye/does-light-sleep-alarm-work.html)
+- [Can heart rate show your sleep stage?](https://ami3466.github.io/groggybye/heart-rate-sleep-stages.html)
+- [Is a sleep cycle really 90 minutes?](https://ami3466.github.io/groggybye/sleep-cycle-90-minutes.html)
+- [How long does sleep inertia last?](https://ami3466.github.io/groggybye/how-long-does-sleep-inertia-last.html)
+- [How long should a nap be?](https://ami3466.github.io/groggybye/nap-length-alarm.html)
+- [How to wake up less groggy](https://ami3466.github.io/groggybye/wake-up-less-groggy.html)
 
 ## Feedback
 
