@@ -1,5 +1,14 @@
 """Builds the static GroggyBye site into docs/. Run: python3 build.py"""
-import json,html,datetime,os
+import json,html,datetime,os,re,struct
+def jpg_size(p):
+    b=open(p,'rb').read();i=2
+    while True:
+        m,n=struct.unpack('>xBH',b[i:i+4])
+        if 0xC0<=m<=0xCF and m not in(0xC4,0xC8,0xCC): h,w=struct.unpack('>HH',b[i+5:i+9]);return w,h
+        i+=2+n
+def sized(h):
+    """Give each video its poster's shape, so the page doesn't jump when it loads."""
+    return re.sub(r'<video ([^>]*poster="([^"]+)")',lambda m:'<video width="%d" height="%d" '%jpg_size('docs/'+m[2])+m[1],h)
 B='https://ami3466.github.io/groggybye/'
 AS='https://apps.apple.com/us/app/groggybye-light-sleep-alarm/id6839351678'
 D='2026-12-26'
@@ -8,10 +17,10 @@ main,header,footer{max-width:760px;margin:0 auto;padding:0 22px}header{padding-t
 header a{color:#fff;text-decoration:none}header .n{font-weight:600;margin-right:auto}h1{font-size:2.3rem;line-height:1.15;font-weight:600;color:#fff;margin:56px 0 18px;letter-spacing:-.02em}
 h2{color:#fff;font-size:1.4rem;margin:44px 0 10px}a{color:#9aa3ff}.cta{display:inline-block;margin:14px 0}.cta img{height:56px;display:block}
 table{width:100%;border-collapse:collapse;margin:18px 0}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid #23263a;vertical-align:top}th{color:#fff}
-.shot{display:block;margin:34px auto;width:280px;max-width:100%;border-radius:28px;border:1px solid #23263a}video{display:block;margin:34px auto;width:320px;max-width:100%;border-radius:24px;border:1px solid #23263a}
+.shot{display:block;margin:34px auto;width:280px;max-width:100%;border-radius:28px;border:1px solid #23263a}video{display:block;margin:34px auto;width:320px;max-width:100%;height:auto;border-radius:24px;border:1px solid #23263a}
 li{margin:8px 0}.hero{display:flex;gap:44px;align-items:center;margin-top:30px}.hero>div{flex:1}.hero h1{margin:0 0 18px;font-size:2.7rem}.hero video{width:270px;margin:0;flex:none}.s{color:#8d91a8;font-size:16px;margin:0}@media(max-width:640px){.hero{display:block;margin-top:34px}.hero h1{font-size:2.2rem}.hero video{width:320px;margin:30px auto}}footer{margin-top:70px;padding-top:22px;padding-bottom:50px;color:#8d91a8;font-size:16px;border-top:1px solid #23263a}@media(max-width:640px){table{display:block;overflow-x:auto;font-size:15px;line-height:1.45}th,td{padding:9px 6px}header{gap:14px;font-size:16px}h1{margin-top:38px}}'''
-CTA=f'<a class="cta" href="{AS}"><img src="img/app-store-badge.svg" alt="Download GroggyBye on the App Store"></a>'
-VID='<video controls playsinline preload="metadata" poster="img/poster.jpg" src="img/groggybye-demo.mp4"></video>' if os.path.exists('docs/img/groggybye-demo.mp4') else '<img class="shot" src="img/morning-report.webp" alt="GroggyBye morning report with sleep stages and heart rate">'
+CTA=f'<a class="cta" href="{AS}"><img src="img/app-store-badge.svg" alt="Download GroggyBye on the App Store" width="168" height="56"></a>'
+VID='<video controls playsinline preload="none" poster="img/poster.jpg" src="img/groggybye-demo.mp4"></video>' if os.path.exists('docs/img/groggybye-demo.mp4') else '<img class="shot" src="img/morning-report.webp" alt="GroggyBye morning report with sleep stages and heart rate">'
 P=[]
 def page(slug,title,desc,body,ld=None):P.append((slug,title,desc,body,ld))
 page('index','GroggyBye: wake up in light sleep, by your heart rate','Free iPhone alarm that reads live heart rate from a WHOOP, Garmin or Bluetooth strap and rings when you are in light sleep.',f'''<div class="hero"><div><h1>An alarm that waits for light sleep</h1>
@@ -64,10 +73,11 @@ page('does-light-sleep-alarm-work','Does waking up in light sleep help? What the
 <h2>What does not</h2><ul><li>A study that controlled for time of day found no significant difference in grogginess between waking from stage 2 and waking from deep sleep. (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3130065/">Scheer and colleagues</a>)</li><li>A 2024 test of a &ldquo;smart&rdquo; bedroom alarm using light, sound and temperature found no significant difference from a normal alarm in alertness tests or sleepiness. (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10969141/">Clocks &amp; Sleep, 2024</a>) It tested a different kind of alarm, not sleep-stage timing.</li></ul>
 <h2>What it means for you</h2><ul><li>Enough sleep matters more than perfect timing. The reviews agree that lost sleep makes grogginess worse.</li><li>Most deep sleep comes early in the night, so an alarm after a full night often lands in lighter sleep anyway. Timing has more to offer after short or irregular nights.</li><li>Try it for two weeks and note how each morning feels. GroggyBye asks you that after every alarm and keeps your answers next to the night's chart.</li></ul>
 <p>GroggyBye is for general wellness. It is not a medical device. If you are always exhausted, talk to a doctor.</p>{CTA}''')
-page('whoop-smart-alarm','Does WHOOP have a smart alarm that wakes you in light sleep?','WHOOP can wake you at a set time, at your sleep goal or at a recovery target, but not by light sleep. How to add that on iPhone.',f"""<h1>Does WHOOP have a smart alarm that wakes you in light sleep?</h1>
+page('whoop-smart-alarm','Does WHOOP have a smart alarm that wakes you in light sleep?','WHOOP can wake you at a set time, sleep goal or recovery target, but not in light sleep. How to add that, and how to stop, snooze or test its alarm.',f"""<h1>Does WHOOP have a smart alarm that wakes you in light sleep?</h1>
 <p><strong>Short answer:</strong> not that we can find, as of December 2026. WHOOP has a silent vibrating alarm, but its smart options go by how much you slept or recovered, not by the sleep stage you are in.</p>
 <h2>What the WHOOP alarm can do</h2><ul><li>Wake you at an exact time.</li><li>Wake you when you reach your sleep goal.</li><li>Wake you when you reach a good recovery.</li></ul><p>For the last two, <a href="https://support.whoop.com/s/article/Sleep-Coach-with-Wake-Alarm?language=en_US">WHOOP uses a one-hour wake window</a> before your latest time.</p>
 <p>WHOOP <a href="https://www.whoop.com/thelocker/new-whoop-4-0-feature-sleep-coach-with-haptic-alerts">describes these options here</a>. In April 2026 a member <a href="https://www.community.whoop.com/t/feature-request-sleep-stage-aware-smart-wake-alarm/14612">asked for a sleep-stage-aware alarm</a> with a wake window, and other members were still discussing it that October.</p>
+<h2>How to stop, snooze or test the WHOOP alarm</h2><ul><li><strong>Stop it:</strong> <a href="https://www.community.whoop.com/t/how-do-i-turn-off-my-harptic-alarm-in-the-morning/318">double-tap the band</a>. If you do nothing, it stops by itself after 30 seconds.</li><li><strong>Turn it off before it goes off:</strong> open the sleep planner in the WHOOP app and switch the alarm off.</li><li><strong>Snooze:</strong> we could not find a snooze. The same WHOOP Community reply, from April 2025, says there isn't one.</li><li><strong>Sound:</strong> it has none. It only vibrates.</li><li><strong>Taps do nothing on a WHOOP 5.0:</strong> <a href="https://www.community.whoop.com/t/whoop-tap-to-silence-alarm/4582">tap more firmly, or on a different spot</a>. A July 2025 reply there said WHOOP was working on it.</li><li><strong>Test it:</strong> set an Exact Time alarm for a few minutes from now, with the band connected.</li></ul><p>If it runs out before you wake, see <a href="whoop-alarm-not-waking-you.html">what to do when the WHOOP alarm does not wake you</a>.</p>
 <h2>How to get a light-sleep alarm with a WHOOP</h2><p>WHOOP can broadcast your live heart rate over Bluetooth. GroggyBye, our free iPhone app, reads it, estimates your sleep stage and rings in light sleep between the two times you choose. <a href="whoop-light-sleep-alarm.html">Setup takes four steps</a>.</p>
 <h2>Which one to use</h2><table><tr><th></th><th>WHOOP alarm</th><th>GroggyBye</th></tr><tr><td>Wakes you with</td><td>Vibration on the wrist</td><td>Sound on the iPhone</td></tr><tr><td>Picks the moment by</td><td>Time, sleep goal or recovery</td><td>Estimated light sleep</td></tr><tr><td>Battery</td><td>Normal use</td><td>Extra, because the band broadcasts all night</td></tr><tr><td>Good for</td><td>Not waking a partner</td><td>Waking at a lighter moment</td></tr></table>
 <p>You can use both: set the WHOOP alarm for your latest time as a second backup.</p>{CTA}""")
@@ -446,7 +456,7 @@ def lbody(x):
             o+= [f'<p>{e(l)}</p>' for l in ps]
             if li: o.append('<ul>'+''.join(f'<li>{e(l)}</li>' for l in li)+'</ul>')
         lv=f"img/groggybye-{x['slug']}.mp4"
-        if n==1: o+=[CTA,f'<video controls playsinline preload="metadata" poster="img/poster-{x["slug"]}.jpg" src="{lv}"></video>' if os.path.exists('docs/'+lv) else VID]
+        if n==1: o+=[CTA,f'<video controls playsinline preload="none" poster="img/poster-{x["slug"]}.jpg" src="{lv}"></video>' if os.path.exists('docs/'+lv) else VID]
     return ''.join(o)
 for x in LP: page(x['slug'],x['title'],x['desc'],lbody(x))
 ALT=''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l,u in [('en',B),('x-default',B)]+[(x['slug'],B+x['slug']+'.html') for x in LP])
@@ -461,7 +471,7 @@ for s,t,d,b,ld in P:
     if s not in ('index','press'): ld={'@context':'https://schema.org','@graph':[{k:v for k,v in ld.items() if k!='@context'},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'GroggyBye','item':B},{'@type':'ListItem','position':2,'name':t,'item':u}]}]}
     e=html.escape
     page_html=(f'''<!doctype html><html lang="{s if s in LS else 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)}</title><meta name="description" content="{e(d)}"><link rel="canonical" href="{u}">{ALT if s in LS or s=="index" else ""}<meta name="apple-itunes-app" content="app-id=6839351678"><meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(d)}"><meta property="og:image" content="{B}img/og.png">{vm if s in ('index','press') else ''}<meta property="og:url" content="{u}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="img/icon.webp"><style>{CSS}</style><script type="application/ld+json">{json.dumps(ld)}</script></head><body><header><a class="n" href="./">GroggyBye</a><a href="compatible-devices.html">Devices</a><a href="faq.html">FAQ</a><a href="press.html">Press</a><a href="{AS}">App Store</a></header><main>{b}</main><footer>{LINKS if s in LS or s=="index" else ""}Made by the developer of GroggyBye. <a href="https://flowengine.cloud/groggybye/privacy">Privacy</a> &middot; <a href="https://flowengine.cloud/groggybye/support">Support</a><br>Not a medical device. Not affiliated with WHOOP, Garmin, Polar, Wahoo, Oura or Apple.</footer></body></html>''')
-    open(f'docs/{s}.html','w').write(page_html)
+    open(f'docs/{s}.html','w').write(sized(page_html))
 open('docs/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{B if s=="index" else B+s+".html"}</loc><lastmod>{D}</lastmod></url>' for s,*_ in P)+'</urlset>')
 MOVED={'iphone-alarm-silent-mode': 'iphone-alarm-not-going-off', 'iphone-alarm-too-quiet': 'iphone-alarm-not-going-off', 'light-sleep-alarm-apps': 'smart-alarm-apps-compared', 'polar-h10-sleep': 'sleep-with-heart-rate-strap', 'coospo-heart-rate-monitor-sleep': 'sleep-with-heart-rate-strap', 'wahoo-tickr-sleep': 'sleep-with-heart-rate-strap', 'polar-verity-sense-sleep': 'sleep-with-heart-rate-strap'}
 for a,b in MOVED.items():
