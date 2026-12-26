@@ -2,7 +2,7 @@
  {
   "slug": "de",
   "name": "Deutsch",
-  "title": "GroggyBye: Wecker für leichten Schlaf mit WHOOP oder Garmin",
+  "title": "Schlafphasenwecker für Garmin und WHOOP | GroggyBye",
   "desc": "GroggyBye liest nachts deine Herzfrequenz mit und klingelt, wenn du im leichten Schlaf bist, innerhalb deines Zeitfensters.",
   "blocks": [
    [
@@ -35,6 +35,15 @@
     "- Zur spätesten Zeit ist immer ein Systemwecker gestellt, auch wenn die Verbindung abbricht."
    ],
    [
+    "Garmin hat seinen eigenen: Intelligenter Wecker",
+    "- Neuere Uhren wie Venu 4, vívoactive 6, fēnix 8, Forerunner 570 und 970 haben ihn eingebaut. Öffne auf der Uhr einen Alarm, wähle Bearbeiten und dann Intelligenter Wecker.",
+    "- Er weckt dich in den 30 Minuten vor deiner Weckzeit, wenn der Moment passt. Zur eingestellten Zeit klingelt er immer.",
+    "- In den Handbüchern von Venu 3, fēnix 7, Forerunner 265 und 965 haben wir ihn im Dezember 2026 nicht gefunden.",
+    "- GroggyBye nutzt die Herzfrequenz, die deine Uhr sendet. Du wählst das Zeitfenster selbst. Es klingelt auf dem iPhone, nicht am Handgelenk.",
+    "- Der WHOOP-Wecker vibriert nur. Er richtet sich nach Uhrzeit, Schlafziel oder Erholung, nicht nach der Schlafphase.",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/DE-DE/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">Garmin-Handbuch</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">Welche Garmin-Uhren (Englisch)</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
+   ],
+   [
     "PRIVAT",
     "Herzfrequenz und Schlafverlauf bleiben auf deinem iPhone."
    ],
@@ -50,7 +59,7 @@
  {
   "slug": "es",
   "name": "Español",
-  "title": "GroggyBye: alarma de sueño ligero con WHOOP o Garmin",
+  "title": "Despertador inteligente para Garmin y WHOOP | GroggyBye",
   "desc": "GroggyBye lee tu frecuencia cardíaca durante la noche y suena cuando estás en sueño ligero, dentro del horario que eliges.",
   "blocks": [
    [
@@ -83,6 +92,15 @@
     "- Siempre hay una alarma del sistema a tu hora límite, aunque se desconecte el dispositivo."
    ],
    [
+    "Garmin tiene el suyo: Despertador inteligente",
+    "- Lo incluyen relojes recientes como Venu 4, vívoactive 6, fēnix 8, Forerunner 570 y 970. En el reloj, abre una alarma, elige Editar y luego Despertador inteligente.",
+    "- Intenta despertarte en los 30 minutos antes de la hora elegida. A esa hora suena siempre.",
+    "- En diciembre de 2026 no lo encontramos en los manuales de Venu 3, fēnix 7, Forerunner 265 y 965.",
+    "- GroggyBye usa la frecuencia cardíaca que transmite tu reloj. Tú eliges el intervalo. Suena en el iPhone, no en la muñeca.",
+    "- La alarma de WHOOP solo vibra. Se guía por la hora, tu objetivo de sueño o tu recuperación, no por la fase del sueño.",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/ES-XM/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">Manual de Garmin</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">Qué relojes Garmin (en inglés)</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
+   ],
+   [
     "PRIVADA",
     "Tu frecuencia cardíaca y tu historial se quedan en tu iPhone."
    ],
@@ -98,7 +116,7 @@
  {
   "slug": "fr",
   "name": "Français",
-  "title": "GroggyBye : réveil en sommeil léger avec WHOOP ou Garmin",
+  "title": "Réveil intelligent pour Garmin et WHOOP | GroggyBye",
   "desc": "GroggyBye lit votre fréquence cardiaque pendant la nuit et sonne quand vous êtes en sommeil léger, dans la plage horaire que vous choisissez.",
   "blocks": [
    [
@@ -131,6 +149,15 @@
     "- Une alarme système est toujours réglée à votre heure limite, même si l'appareil se déconnecte."
    ],
    [
+    "Garmin a le sien : le Réveil Smart Alarm",
+    "- Il est intégré aux montres récentes comme les Venu 4, vívoactive 6, fēnix 8, Forerunner 570 et 970. Sur la montre, ouvrez une alarme, choisissez Modifier, puis Réveil Smart Alarm.",
+    "- Il essaie de vous réveiller dans les 30 minutes avant l'heure choisie. À cette heure, il sonne toujours.",
+    "- En décembre 2026, nous ne l'avons pas trouvé dans les manuels des Venu 3, fēnix 7, Forerunner 265 et 965.",
+    "- GroggyBye utilise la fréquence cardiaque diffusée par votre montre. Vous choisissez la plage horaire. Il sonne sur l'iPhone, pas au poignet.",
+    "- L'alarme de WHOOP vibre seulement. Elle suit l'heure, votre objectif de sommeil ou votre récupération, pas la phase de sommeil.",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/FR-FR/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">Manuel Garmin</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">Quelles montres Garmin (en anglais)</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
+   ],
+   [
     "PRIVÉ",
     "Votre fréquence cardiaque et votre historique restent sur votre iPhone."
    ],
@@ -146,7 +173,7 @@
  {
   "slug": "it",
   "name": "Italiano",
-  "title": "GroggyBye: sveglia nel sonno leggero con WHOOP o Garmin",
+  "title": "Sveglia intelligente per Garmin e WHOOP | GroggyBye",
   "desc": "GroggyBye legge la tua frequenza cardiaca durante la notte e suona quando sei nel sonno leggero, nella fascia oraria che scegli.",
   "blocks": [
    [
@@ -179,6 +206,15 @@
     "- All'orario massimo c'è sempre una sveglia di sistema, anche se il dispositivo si disconnette."
    ],
    [
+    "Garmin ha la sua: Sveglia smart",
+    "- È integrata negli orologi recenti come Venu 4, vívoactive 6, fēnix 8, Forerunner 570 e 970. Sull'orologio apri una sveglia, scegli Modifica e poi Sveglia smart.",
+    "- Prova a svegliarti nei 30 minuti prima dell'ora scelta. A quell'ora suona sempre.",
+    "- A dicembre 2026 non l'abbiamo trovata nei manuali di Venu 3, fēnix 7, Forerunner 265 e 965.",
+    "- GroggyBye usa la frequenza cardiaca trasmessa dal tuo orologio. La fascia oraria la scegli tu. Suona sull'iPhone, non al polso.",
+    "- La sveglia di WHOOP vibra soltanto. Si basa sull'ora, sull'obiettivo di sonno o sul recupero, non sulla fase del sonno.",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/IT-IT/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">Manuale Garmin</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">Quali orologi Garmin (in inglese)</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
+   ],
+   [
     "PRIVATA",
     "La frequenza cardiaca e la cronologia restano sul tuo iPhone."
    ],
@@ -194,7 +230,7 @@
  {
   "slug": "nl",
   "name": "Nederlands",
-  "title": "GroggyBye: wekker voor lichte slaap met WHOOP of Garmin",
+  "title": "Slimme wekker voor Garmin en WHOOP | GroggyBye",
   "desc": "GroggyBye leest 's nachts je hartslag mee en gaat af wanneer je licht slaapt, binnen het tijdvak dat je kiest.",
   "blocks": [
    [
@@ -227,6 +263,15 @@
     "- Op je laatste tijd staat altijd een systeemalarm, ook als de verbinding wegvalt."
    ],
    [
+    "Garmin heeft er zelf een: Smart Wake",
+    "- Smart Wake zit in nieuwere horloges zoals de Venu 4, vívoactive 6, fēnix 8, Forerunner 570 en 970. Open een alarm op je horloge, kies Wijzigen en dan Smart Wake.",
+    "- Het probeert je te wekken in de 30 minuten vóór de ingestelde tijd. Op die tijd gaat het alarm altijd af.",
+    "- In december 2026 vonden we het niet in de handleidingen van de Venu 3, fēnix 7, Forerunner 265 en 965.",
+    "- GroggyBye gebruikt de hartslag die je horloge uitzendt. Je kiest zelf het tijdvak. De wekker klinkt op je iPhone, niet om je pols.",
+    "- Het WHOOP-alarm trilt alleen. Het gaat uit van de tijd, je slaapdoel of je herstel, niet van je slaapfase.",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/NL-NL/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">Garmin-handleiding</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">Welke Garmin-horloges (Engels)</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
+   ],
+   [
     "PRIVÉ",
     "Je hartslag en slaapgeschiedenis blijven op je iPhone."
    ],
@@ -242,7 +287,7 @@
  {
   "slug": "pt-BR",
   "name": "Português",
-  "title": "GroggyBye: alarme no sono leve com WHOOP ou Garmin",
+  "title": "Despertador inteligente para Garmin e WHOOP | GroggyBye",
   "desc": "O GroggyBye lê sua frequência cardíaca durante a noite e toca quando você está em sono leve, dentro do horário que você escolher.",
   "blocks": [
    [
@@ -275,6 +320,15 @@
     "- Sempre há um alarme do sistema no horário limite, mesmo se o aparelho desconectar."
    ],
    [
+    "A Garmin tem o seu: Despertador inteligente",
+    "- Ele vem em relógios mais novos, como Venu 4, vívoactive 6, fēnix 8, Forerunner 570 e 970. No relógio, abra um alarme, escolha Editar e depois Despertador inteligente.",
+    "- Ele tenta acordar você nos 30 minutos antes do horário escolhido. Nesse horário, sempre toca.",
+    "- Em dezembro de 2026, não o encontramos nos manuais de Venu 3, fēnix 7, Forerunner 265 e 965.",
+    "- O GroggyBye usa a frequência cardíaca que o relógio transmite. Você escolhe o intervalo. Ele toca no iPhone, não no pulso.",
+    "- O alarme da WHOOP só vibra. Ele segue o horário, sua meta de sono ou sua recuperação, não a fase do sono.",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/PT-BR/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">Manual da Garmin</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">Quais relógios Garmin (em inglês)</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
+   ],
+   [
     "PRIVADO",
     "Sua frequência cardíaca e seu histórico ficam no seu iPhone."
    ],
@@ -290,7 +344,7 @@
  {
   "slug": "pl",
   "name": "Polski",
-  "title": "GroggyBye: budzik w lekkim śnie z WHOOP lub Garminem",
+  "title": "Inteligentny budzik dla Garmina i WHOOP | GroggyBye",
   "desc": "GroggyBye odczytuje w nocy Twoje tętno i dzwoni, gdy śpisz lekko, w wybranym przez Ciebie przedziale czasu.",
   "blocks": [
    [
@@ -323,6 +377,15 @@
     "- O najpóźniejszej godzinie zawsze jest ustawiony alarm systemowy, nawet gdy urządzenie się rozłączy."
    ],
    [
+    "Garmin ma własny: Inteligentny budzik",
+    "- Mają go nowsze zegarki, na przykład Venu 4, vívoactive 6, fēnix 8, Forerunner 570 i 970. Otwórz alarm na zegarku, wybierz Edytuj, a potem Inteligentny budzik.",
+    "- Próbuje obudzić Cię w ciągu 30 minut przed ustawioną godziną. O tej godzinie dzwoni zawsze.",
+    "- W grudniu 2026 nie znaleźliśmy go w instrukcjach Venu 3, fēnix 7, Forerunner 265 i 965.",
+    "- GroggyBye korzysta z tętna, które nadaje zegarek. Przedział czasu wybierasz samodzielnie. Dzwoni iPhone, a nie zegarek na nadgarstku.",
+    "- Alarm WHOOP tylko wibruje. Kieruje się godziną, celem snu albo regeneracją, a nie fazą snu.",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/PL-PL/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">Instrukcja Garmina</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">Które zegarki Garmin (po angielsku)</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
+   ],
+   [
     "PRYWATNOŚĆ",
     "Tętno i historia snu zostają na Twoim iPhonie."
    ],
@@ -338,7 +401,7 @@
  {
   "slug": "ja",
   "name": "日本語",
-  "title": "GroggyBye: WHOOPやGarminの心拍で浅い眠りに起こす目覚まし",
+  "title": "GarminとWHOOPの心拍で使うスマートアラーム | GroggyBye",
   "desc": "GroggyByeは夜の間に心拍数を読み取り、選んだ時間帯の中で眠りが浅いときに鳴ります。",
   "blocks": [
    [
@@ -371,6 +434,15 @@
     "- 接続が切れても、いちばん遅い時刻のシステムアラームが鳴ります。"
    ],
    [
+    "Garmin本体のスマートアラーム（Smart Wake）",
+    "- Venu 4、vívoactive 6、fēnix 8、Forerunner 570・970などの新しい機種に入っています。ウォッチのアラーム編集画面でSmart Wakeの項目を探してください。",
+    "- 設定時刻の前30分間で、睡眠に合わせて起こそうとします。設定時刻には必ず鳴ります。",
+    "- 2026年12月時点で、Venu 3、fēnix 7、Forerunner 265・965のマニュアルには見つかりませんでした。",
+    "- GroggyByeは、ウォッチが送信する心拍数を使います。時間帯は自分で選べます。鳴るのは手首ではなくiPhoneです。",
+    "- WHOOPのアラームは振動のみです。時刻、睡眠目標、回復度をもとに動き、睡眠段階は使いません。",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/EN-US/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">Garminマニュアル（英語）</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">対応するGarmin機種（英語）</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
+   ],
+   [
     "プライバシー",
     "心拍数と睡眠の履歴はiPhoneの中にだけ保存されます。"
    ],
@@ -386,7 +458,7 @@
  {
   "slug": "ko",
   "name": "한국어",
-  "title": "GroggyBye: WHOOP·Garmin 심박수로 얕은 수면에 깨우는 알람",
+  "title": "가민·WHOOP 심박수로 깨우는 스마트 알람 | GroggyBye",
   "desc": "GroggyBye는 밤새 심박수를 실시간으로 읽고, 정한 시간대 안에서 얕은 수면일 때 울립니다.",
   "blocks": [
    [
@@ -417,6 +489,15 @@
     "- 앱이 iPhone에서 심박수로 수면 단계를 추정합니다.",
     "- 얕은 수면일 때 울립니다.",
     "- 기기 연결이 끊겨도 가장 늦은 시각에는 항상 시스템 알람이 울립니다."
+   ],
+   [
+    "가민 자체 스마트 알람(Smart Wake)",
+    "- Venu 4, vívoactive 6, fēnix 8, Forerunner 570·970 같은 최신 시계에 들어 있습니다. 시계의 알람 편집 화면에서 Smart Wake 항목을 찾아보세요.",
+    "- 설정한 시각 전 30분 동안 수면에 맞춰 깨우려고 합니다. 설정한 시각에는 항상 울립니다.",
+    "- 2026년 12월에 확인한 Venu 3, fēnix 7, Forerunner 265·965 설명서에는 없었습니다.",
+    "- GroggyBye는 시계가 보내는 심박수를 사용합니다. 시간대는 직접 정합니다. 손목이 아니라 iPhone에서 울립니다.",
+    "- WHOOP 알람은 진동만 합니다. 시각, 수면 목표, 회복도를 기준으로 하며 수면 단계는 쓰지 않습니다.",
+    "<a href=\"https://www8.garmin.com/manuals/webhelp/GUID-8C2C402F-55AC-431F-9CF2-1442B89CE149/EN-US/GUID-5F030BAF-DBBA-4201-A99C-5F3E1C16CC4D.html\">가민 설명서(영어)</a> · <a href=\"garmin-smart-wake.html\" lang=\"en\">지원하는 가민 시계(영어)</a> · <a href=\"whoop-smart-alarm.html\" lang=\"en\">WHOOP alarm</a>"
    ],
    [
     "개인정보",

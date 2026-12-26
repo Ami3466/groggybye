@@ -447,14 +447,15 @@ def low(h):
     h=_re.sub(r'(\? )(\w)',lambda m:m[1]+m[2].upper(),h)
     return h.replace('Kein gerät? Teste die demo','Kein Gerät? Teste die Demo')
 def lbody(x):
-    e=html.escape;_h=x['title'].split(':',1)[1].strip();o=[f"<h1>{e(_h[0].upper()+_h[1:])}</h1>"]
+    e=html.escape;_h=x['title'].split(' | ')[0];o=[f"<h1>{e(_h[0].upper()+_h[1:])}</h1>"]
     for n,b in enumerate(x['blocks']):
         if len(b)==1: o.append(f'<p>{e(b[0])}</p>')
         else:
-            o.append(f'<h2>{e(low(b[0]))}</h2>')
+            o.append(f'<h2>{e(low(b[0]) if b[0]==b[0].upper() else b[0])}</h2>')
             li=[l[2:] for l in b[1:] if l.startswith('- ')];ps=[l for l in b[1:] if not l.startswith('- ')]
-            o+= [f'<p>{e(l)}</p>' for l in ps]
+            o+= [f'<p>{e(l)}</p>' for l in ps if l[0]!='<']
             if li: o.append('<ul>'+''.join(f'<li>{e(l)}</li>' for l in li)+'</ul>')
+            o+= [f'<p>{l}</p>' for l in ps if l[0]=='<']   # our own links, already HTML
         lv=f"img/groggybye-{x['slug']}.mp4"
         if n==1: o+=[CTA,f'<video controls playsinline preload="none" poster="img/poster-{x["slug"]}.jpg" src="{lv}"></video>' if os.path.exists('docs/'+lv) else VID]
     return ''.join(o)
