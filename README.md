@@ -30,6 +30,8 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [Can you sleep with a Polar H10?](https://ami3466.github.io/groggybye/polar-h10-sleep.html)
 - [Can you use a Polar Verity Sense for sleep?](https://ami3466.github.io/groggybye/polar-verity-sense-sleep.html)
 - [Can you sleep with a COOSPO heart rate monitor?](https://ami3466.github.io/groggybye/coospo-heart-rate-monitor-sleep.html)
+- [Can you sleep with a Wahoo TICKR?](https://ami3466.github.io/groggybye/wahoo-tickr-sleep.html)
+- [Garmin HRM 600 not connecting to an iPhone app](https://ami3466.github.io/groggybye/garmin-hrm-600-iphone-app.html)
 - [Which wearables broadcast heart rate over Bluetooth?](https://ami3466.github.io/groggybye/compatible-devices.html)
 - [WHOOP Heart Rate Broadcast not working: what to check](https://ami3466.github.io/groggybye/whoop-heart-rate-broadcast-not-working.html)
 - [Broadcast heart rate from a Garmin, by model](https://ami3466.github.io/groggybye/garmin-broadcast-heart-rate.html)
