@@ -299,7 +299,13 @@ page('press','GroggyBye press kit','Facts, screenshots, icon and contact for wri
 <p>GroggyBye is not affiliated with WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura or Apple.</p>''')
 LP=json.load(open('lang/pages.json'))
 LS={x['slug'] for x in LP}
-def low(h): return h if any(ord(c)>0x2fff for c in h) else h[0]+h[1:].lower() if h[0] not in '¿' else h[:2]+h[2:].lower()
+import re as _re
+def low(h):
+    if any(ord(c)>0x2fff for c in h): return h
+    i=1 if h[0]=='¿' else 0
+    h=h[:i+1]+h[i+1:].lower()
+    h=_re.sub(r'(\? )(\w)',lambda m:m[1]+m[2].upper(),h)
+    return h.replace('Kein gerät? Teste die demo','Kein Gerät? Teste die Demo')
 def lbody(x):
     e=html.escape;o=[f"<h1>{e(x['title'].split(':',1)[1].strip())}</h1>"]
     for n,b in enumerate(x['blocks']):
