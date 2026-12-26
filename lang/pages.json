@@ -1,0 +1,386 @@
+[
+ {
+  "slug": "de",
+  "name": "Deutsch",
+  "title": "GroggyBye: Wecker für leichten Schlaf mit WHOOP oder Garmin",
+  "desc": "GroggyBye liest nachts deine Herzfrequenz mit und klingelt, wenn du im leichten Schlaf bist, innerhalb deines Zeitfensters.",
+  "blocks": [
+   [
+    "GroggyBye liest nachts deine Herzfrequenz mit und klingelt, wenn du im leichten Schlaf bist, innerhalb deines Zeitfensters. Kommt kein guter Moment, klingelt es zu deiner spätesten Zeit."
+   ],
+   [
+    "Version 1.0 ist kostenlos. Kein Abo, keine In-App-Käufe, keine Werbung, kein Konto. Die App ist auf Englisch."
+   ],
+   [
+    "WAS DU BRAUCHST",
+    "Ein Gerät, das die Herzfrequenz über Standard-Bluetooth sendet:",
+    "- WHOOP: Heart Rate Broadcast in der WHOOP-App starten",
+    "- Garmin: Übertragung der Herzfrequenz auf der Uhr einschalten (Modelle mit Bluetooth)",
+    "- Brustgurte: Polar H10, Wahoo TICKR, COOSPO und ähnliche",
+    "- Armbänder: Polar Verity Sense und ähnliche"
+   ],
+   [
+    "WAS NICHT GEHT",
+    "Die Apple Watch wird noch nicht unterstützt. Oura, Ultrahuman, RingConn, Samsung Galaxy Ring und Eight Sleep senden keine Live-Herzfrequenz."
+   ],
+   [
+    "KEIN GERÄT? TESTE DIE DEMO",
+    "Öffne Devices und tippe auf \"Run a demo night\". In etwa zweieinhalb Minuten siehst du eine aufgezeichnete Nacht samt Wecker."
+   ],
+   [
+    "SO FUNKTIONIERT ES",
+    "- Wähle die früheste und die späteste Weckzeit.",
+    "- Die App schätzt deine Schlafphase aus dem Puls, direkt auf dem iPhone.",
+    "- Sie klingelt in einem Moment mit leichtem Schlaf.",
+    "- Zur spätesten Zeit ist immer ein Systemwecker gestellt, auch wenn die Verbindung abbricht."
+   ],
+   [
+    "PRIVAT",
+    "Herzfrequenz und Schlafverlauf bleiben auf deinem iPhone."
+   ],
+   [
+    "GUT ZU WISSEN",
+    "Die Messung über Nacht braucht zusätzlichen Akku auf iPhone und Gerät."
+   ],
+   [
+    "Schlafphasen sind eine Schätzung für das allgemeine Wohlbefinden. GroggyBye ist kein Medizinprodukt. Keine Verbindung zu WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura, Ultrahuman, RingConn, Samsung, Eight Sleep oder Apple."
+   ]
+  ]
+ },
+ {
+  "slug": "es",
+  "name": "Español",
+  "title": "GroggyBye: alarma de sueño ligero con WHOOP o Garmin",
+  "desc": "GroggyBye lee tu frecuencia cardíaca durante la noche y suena cuando estás en sueño ligero, dentro del horario que eliges.",
+  "blocks": [
+   [
+    "GroggyBye lee tu frecuencia cardíaca durante la noche y suena cuando estás en sueño ligero, dentro del horario que eliges. Si no llega un buen momento, suena a tu hora límite."
+   ],
+   [
+    "La versión 1.0 es gratis. Sin suscripción, sin compras, sin anuncios y sin cuenta. La app está en inglés."
+   ],
+   [
+    "QUÉ NECESITAS",
+    "Un dispositivo que transmita la frecuencia cardíaca por Bluetooth estándar:",
+    "- WHOOP: activa Heart Rate Broadcast en la app de WHOOP",
+    "- Garmin: activa la transmisión de frecuencia cardíaca en el reloj (modelos con Bluetooth)",
+    "- Bandas de pecho: Polar H10, Wahoo TICKR, COOSPO y similares",
+    "- Bandas de brazo: Polar Verity Sense y similares"
+   ],
+   [
+    "QUÉ NO FUNCIONA",
+    "Apple Watch todavía no es compatible. Oura, Ultrahuman, RingConn, Samsung Galaxy Ring y Eight Sleep no transmiten el pulso en vivo."
+   ],
+   [
+    "¿SIN DISPOSITIVO? PRUEBA LA DEMO",
+    "Abre Devices y toca \"Run a demo night\". Verás una noche grabada con su alarma en unos dos minutos y medio."
+   ],
+   [
+    "CÓMO FUNCIONA",
+    "- Elige la hora más temprana y la más tarde para despertarte.",
+    "- La app estima tu fase de sueño a partir del pulso, en tu iPhone.",
+    "- Suena en un momento de sueño ligero.",
+    "- Siempre hay una alarma del sistema a tu hora límite, aunque se desconecte el dispositivo."
+   ],
+   [
+    "PRIVADA",
+    "Tu frecuencia cardíaca y tu historial se quedan en tu iPhone."
+   ],
+   [
+    "BUENO SABERLO",
+    "Leer el pulso toda la noche gasta más batería en el iPhone y en el dispositivo."
+   ],
+   [
+    "Las fases de sueño son una estimación para bienestar general. GroggyBye no es un dispositivo médico. Sin relación con WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura, Ultrahuman, RingConn, Samsung, Eight Sleep ni Apple."
+   ]
+  ]
+ },
+ {
+  "slug": "fr",
+  "name": "Français",
+  "title": "GroggyBye : réveil en sommeil léger avec WHOOP ou Garmin",
+  "desc": "GroggyBye lit votre fréquence cardiaque pendant la nuit et sonne quand vous êtes en sommeil léger, dans la plage horaire que vous choisissez.",
+  "blocks": [
+   [
+    "GroggyBye lit votre fréquence cardiaque pendant la nuit et sonne quand vous êtes en sommeil léger, dans la plage horaire que vous choisissez. Si aucun bon moment ne vient, il sonne à votre heure limite."
+   ],
+   [
+    "La version 1.0 est gratuite. Sans abonnement, sans achat intégré, sans publicité, sans compte. L'app est en anglais."
+   ],
+   [
+    "CE QU'IL VOUS FAUT",
+    "Un appareil qui diffuse la fréquence cardiaque en Bluetooth standard :",
+    "- WHOOP : lancez Heart Rate Broadcast dans l'app WHOOP",
+    "- Garmin : activez la diffusion de la fréquence cardiaque sur la montre (modèles Bluetooth)",
+    "- Ceintures : Polar H10, Wahoo TICKR, COOSPO et similaires",
+    "- Brassards : Polar Verity Sense et similaires"
+   ],
+   [
+    "CE QUI NE MARCHE PAS",
+    "L'Apple Watch n'est pas encore prise en charge. Oura, Ultrahuman, RingConn, Samsung Galaxy Ring et Eight Sleep ne diffusent pas le pouls en direct."
+   ],
+   [
+    "PAS D'APPAREIL ? ESSAYEZ LA DÉMO",
+    "Ouvrez Devices et touchez « Run a demo night ». Vous verrez une nuit enregistrée et son réveil en deux minutes et demie environ."
+   ],
+   [
+    "COMMENT ÇA MARCHE",
+    "- Choisissez l'heure la plus tôt et la plus tard pour vous réveiller.",
+    "- L'app estime votre phase de sommeil à partir du pouls, sur votre iPhone.",
+    "- Elle sonne à un moment de sommeil léger.",
+    "- Une alarme système est toujours réglée à votre heure limite, même si l'appareil se déconnecte."
+   ],
+   [
+    "PRIVÉ",
+    "Votre fréquence cardiaque et votre historique restent sur votre iPhone."
+   ],
+   [
+    "BON À SAVOIR",
+    "Lire le pouls toute la nuit consomme plus de batterie sur l'iPhone et sur l'appareil."
+   ],
+   [
+    "Les phases de sommeil sont une estimation, pour le bien-être général. GroggyBye n'est pas un dispositif médical. Sans lien avec WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura, Ultrahuman, RingConn, Samsung, Eight Sleep ou Apple."
+   ]
+  ]
+ },
+ {
+  "slug": "it",
+  "name": "Italiano",
+  "title": "GroggyBye: sveglia nel sonno leggero con WHOOP o Garmin",
+  "desc": "GroggyBye legge la tua frequenza cardiaca durante la notte e suona quando sei nel sonno leggero, nella fascia oraria che scegli.",
+  "blocks": [
+   [
+    "GroggyBye legge la tua frequenza cardiaca durante la notte e suona quando sei nel sonno leggero, nella fascia oraria che scegli. Se non arriva un buon momento, suona all'orario massimo."
+   ],
+   [
+    "La versione 1.0 è gratis. Nessun abbonamento, nessun acquisto in-app, nessuna pubblicità, nessun account. L'app è in inglese."
+   ],
+   [
+    "COSA TI SERVE",
+    "Un dispositivo che trasmette la frequenza cardiaca via Bluetooth standard:",
+    "- WHOOP: avvia Heart Rate Broadcast nell'app WHOOP",
+    "- Garmin: attiva la trasmissione della frequenza cardiaca sull'orologio (modelli con Bluetooth)",
+    "- Fasce toraciche: Polar H10, Wahoo TICKR, COOSPO e simili",
+    "- Fasce da braccio: Polar Verity Sense e simili"
+   ],
+   [
+    "COSA NON FUNZIONA",
+    "Apple Watch non è ancora supportato. Oura, Ultrahuman, RingConn, Samsung Galaxy Ring ed Eight Sleep non trasmettono il battito in diretta."
+   ],
+   [
+    "NESSUN DISPOSITIVO? PROVA LA DEMO",
+    "Apri Devices e tocca \"Run a demo night\". In circa due minuti e mezzo vedi una notte registrata con la sua sveglia."
+   ],
+   [
+    "COME FUNZIONA",
+    "- Scegli l'orario minimo e quello massimo per svegliarti.",
+    "- L'app stima la fase del sonno dal battito, sul tuo iPhone.",
+    "- Suona in un momento di sonno leggero.",
+    "- All'orario massimo c'è sempre una sveglia di sistema, anche se il dispositivo si disconnette."
+   ],
+   [
+    "PRIVATA",
+    "La frequenza cardiaca e la cronologia restano sul tuo iPhone."
+   ],
+   [
+    "BUONO A SAPERSI",
+    "Leggere il battito tutta la notte consuma più batteria sull'iPhone e sul dispositivo."
+   ],
+   [
+    "Le fasi del sonno sono una stima per il benessere generale. GroggyBye non è un dispositivo medico. Nessuna affiliazione con WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura, Ultrahuman, RingConn, Samsung, Eight Sleep o Apple."
+   ]
+  ]
+ },
+ {
+  "slug": "nl",
+  "name": "Nederlands",
+  "title": "GroggyBye: wekker voor lichte slaap met WHOOP of Garmin",
+  "desc": "GroggyBye leest 's nachts je hartslag mee en gaat af wanneer je licht slaapt, binnen het tijdvak dat je kiest.",
+  "blocks": [
+   [
+    "GroggyBye leest 's nachts je hartslag mee en gaat af wanneer je licht slaapt, binnen het tijdvak dat je kiest. Komt er geen goed moment, dan gaat hij af op je laatste tijd."
+   ],
+   [
+    "Versie 1.0 is gratis. Geen abonnement, geen in-app-aankopen, geen advertenties, geen account. De app is in het Engels."
+   ],
+   [
+    "WAT JE NODIG HEBT",
+    "Een apparaat dat je hartslag uitzendt via standaard Bluetooth:",
+    "- WHOOP: start Heart Rate Broadcast in de WHOOP-app",
+    "- Garmin: zet het uitzenden van je hartslag aan op het horloge (modellen met Bluetooth)",
+    "- Borstbanden: Polar H10, Wahoo TICKR, COOSPO en vergelijkbare",
+    "- Armbanden: Polar Verity Sense en vergelijkbare"
+   ],
+   [
+    "WAT NIET WERKT",
+    "Apple Watch wordt nog niet ondersteund. Oura, Ultrahuman, RingConn, Samsung Galaxy Ring en Eight Sleep zenden geen live hartslag uit."
+   ],
+   [
+    "GEEN APPARAAT? PROBEER DE DEMO",
+    "Open Devices en tik op \"Run a demo night\". In ongeveer tweeënhalve minuut zie je een opgenomen nacht met het alarm."
+   ],
+   [
+    "ZO WERKT HET",
+    "- Kies de vroegste en de laatste tijd waarop je wakker wilt worden.",
+    "- De app schat je slaapfase op basis van je hartslag, op je iPhone.",
+    "- Hij gaat af op een moment van lichte slaap.",
+    "- Op je laatste tijd staat altijd een systeemalarm, ook als de verbinding wegvalt."
+   ],
+   [
+    "PRIVÉ",
+    "Je hartslag en slaapgeschiedenis blijven op je iPhone."
+   ],
+   [
+    "GOED OM TE WETEN",
+    "De hele nacht je hartslag lezen kost extra batterij op de iPhone en het apparaat."
+   ],
+   [
+    "Slaapfasen zijn een schatting voor algemeen welzijn. GroggyBye is geen medisch hulpmiddel. Niet verbonden aan WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura, Ultrahuman, RingConn, Samsung, Eight Sleep of Apple."
+   ]
+  ]
+ },
+ {
+  "slug": "pt-BR",
+  "name": "Português",
+  "title": "GroggyBye: alarme no sono leve com WHOOP ou Garmin",
+  "desc": "O GroggyBye lê sua frequência cardíaca durante a noite e toca quando você está em sono leve, dentro do horário que você escolher.",
+  "blocks": [
+   [
+    "O GroggyBye lê sua frequência cardíaca durante a noite e toca quando você está em sono leve, dentro do horário que você escolher. Se não surgir um bom momento, ele toca no seu horário limite."
+   ],
+   [
+    "A versão 1.0 é grátis. Sem assinatura, sem compras, sem anúncios e sem conta. O app está em inglês."
+   ],
+   [
+    "DO QUE VOCÊ PRECISA",
+    "Um aparelho que transmita a frequência cardíaca por Bluetooth padrão:",
+    "- WHOOP: inicie o Heart Rate Broadcast no app do WHOOP",
+    "- Garmin: ative a transmissão da frequência cardíaca no relógio (modelos com Bluetooth)",
+    "- Cintas peitorais: Polar H10, Wahoo TICKR, COOSPO e similares",
+    "- Braçadeiras: Polar Verity Sense e similares"
+   ],
+   [
+    "O QUE NÃO FUNCIONA",
+    "O Apple Watch ainda não é compatível. Oura, Ultrahuman, RingConn, Samsung Galaxy Ring e Eight Sleep não transmitem os batimentos ao vivo."
+   ],
+   [
+    "SEM APARELHO? TESTE A DEMO",
+    "Abra Devices e toque em \"Run a demo night\". Você verá uma noite gravada e o alarme em cerca de dois minutos e meio."
+   ],
+   [
+    "COMO FUNCIONA",
+    "- Escolha o horário mais cedo e o mais tarde para acordar.",
+    "- O app estima sua fase do sono pelos batimentos, no seu iPhone.",
+    "- Ele toca em um momento de sono leve.",
+    "- Sempre há um alarme do sistema no horário limite, mesmo se o aparelho desconectar."
+   ],
+   [
+    "PRIVADO",
+    "Sua frequência cardíaca e seu histórico ficam no seu iPhone."
+   ],
+   [
+    "BOM SABER",
+    "Ler os batimentos a noite toda gasta mais bateria no iPhone e no aparelho."
+   ],
+   [
+    "As fases do sono são uma estimativa para bem-estar geral. O GroggyBye não é um dispositivo médico. Sem vínculo com WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura, Ultrahuman, RingConn, Samsung, Eight Sleep ou Apple."
+   ]
+  ]
+ },
+ {
+  "slug": "ja",
+  "name": "日本語",
+  "title": "GroggyBye: WHOOPやGarminの心拍で浅い眠りに起こす目覚まし",
+  "desc": "GroggyByeは夜の間に心拍数を読み取り、選んだ時間帯の中で眠りが浅いときに鳴ります。",
+  "blocks": [
+   [
+    "GroggyByeは夜の間に心拍数を読み取り、選んだ時間帯の中で眠りが浅いときに鳴ります。よいタイミングがなければ、いちばん遅い時刻に鳴ります。"
+   ],
+   [
+    "バージョン1.0は無料です。サブスクリプション、アプリ内課金、広告、アカウント登録はありません。アプリの表示は英語です。"
+   ],
+   [
+    "必要なもの",
+    "標準のBluetoothで心拍数を送信できる機器：",
+    "- WHOOP：WHOOPアプリでHeart Rate Broadcastを開始",
+    "- Garmin：ウォッチで心拍の転送をオン（Bluetooth対応モデル）",
+    "- 胸ベルト：Polar H10、Wahoo TICKR、COOSPOなど",
+    "- アームバンド：Polar Verity Senseなど"
+   ],
+   [
+    "使えないもの",
+    "Apple Watchにはまだ対応していません。Oura、Ultrahuman、RingConn、Samsung Galaxy Ring、Eight Sleepは心拍数をリアルタイムで送信しないため使えません。"
+   ],
+   [
+    "機器がない方はデモで",
+    "Devicesを開き「Run a demo night」をタップすると、記録済みの一晩とアラームを約2分半で体験できます。"
+   ],
+   [
+    "しくみ",
+    "- 起きたい時刻の範囲（早い時刻と遅い時刻）を選びます。",
+    "- iPhone上で心拍数から睡眠段階を推定します。",
+    "- 眠りが浅いタイミングで鳴ります。",
+    "- 接続が切れても、いちばん遅い時刻のシステムアラームが鳴ります。"
+   ],
+   [
+    "プライバシー",
+    "心拍数と睡眠の履歴はiPhoneの中にだけ保存されます。"
+   ],
+   [
+    "ご注意",
+    "一晩中心拍数を読み取るため、iPhoneと機器の電池を多く使います。"
+   ],
+   [
+    "睡眠段階は一般的な健康管理のための推定値です。GroggyByeは医療機器ではありません。WHOOP、Garmin、Polar、Wahoo、COOSPO、Oura、Ultrahuman、RingConn、Samsung、Eight Sleep、Appleとは関係ありません。"
+   ]
+  ]
+ },
+ {
+  "slug": "ko",
+  "name": "한국어",
+  "title": "GroggyBye: WHOOP·Garmin 심박수로 얕은 수면에 깨우는 알람",
+  "desc": "GroggyBye는 밤새 심박수를 실시간으로 읽고, 정한 시간대 안에서 얕은 수면일 때 울립니다.",
+  "blocks": [
+   [
+    "GroggyBye는 밤새 심박수를 실시간으로 읽고, 정한 시간대 안에서 얕은 수면일 때 울립니다. 알맞은 순간이 없으면 가장 늦은 시각에 울립니다."
+   ],
+   [
+    "버전 1.0은 무료입니다. 구독, 앱 내 구입, 광고, 계정이 없습니다. 앱은 영어로 제공됩니다."
+   ],
+   [
+    "필요한 것",
+    "표준 블루투스로 심박수를 전송하는 기기:",
+    "- WHOOP: WHOOP 앱에서 Heart Rate Broadcast 시작",
+    "- Garmin: 시계에서 심박수 전송 켜기(블루투스 지원 모델)",
+    "- 가슴 스트랩: Polar H10, Wahoo TICKR, COOSPO 등",
+    "- 암밴드: Polar Verity Sense 등"
+   ],
+   [
+    "지원하지 않는 기기",
+    "Apple Watch는 아직 지원하지 않습니다. Oura, Ultrahuman, RingConn, Samsung Galaxy Ring, Eight Sleep은 실시간 심박수를 전송하지 않습니다."
+   ],
+   [
+    "기기가 없다면 데모로 체험하세요",
+    "Devices를 열고 \"Run a demo night\"를 누르세요. 약 2분 30초 동안 녹화된 하룻밤과 알람을 볼 수 있습니다."
+   ],
+   [
+    "사용 방법",
+    "- 일어나고 싶은 가장 이른 시각과 가장 늦은 시각을 정합니다.",
+    "- 앱이 iPhone에서 심박수로 수면 단계를 추정합니다.",
+    "- 얕은 수면일 때 울립니다.",
+    "- 기기 연결이 끊겨도 가장 늦은 시각에는 항상 시스템 알람이 울립니다."
+   ],
+   [
+    "개인정보",
+    "심박수와 수면 기록은 iPhone에만 저장됩니다."
+   ],
+   [
+    "알아 두세요",
+    "밤새 심박수를 읽으면 iPhone과 기기의 배터리를 더 많이 사용합니다."
+   ],
+   [
+    "수면 단계는 일반적인 건강 관리를 위한 추정치입니다. GroggyBye는 의료기기가 아닙니다. WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura, Ultrahuman, RingConn, Samsung, Eight Sleep, Apple과 관련이 없습니다."
+   ]
+  ]
+ }
+]

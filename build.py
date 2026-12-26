@@ -297,6 +297,23 @@ page('press','GroggyBye press kit','Facts, screenshots, icon and contact for wri
 <h2>What is different</h2><ul><li>It uses live heart rate. Many smart alarms use the phone's microphone or motion sensor.</li><li>It rings through Apple's AlarmKit, added in iOS 26, so it sounds in silent mode and Focus.</li><li>Everything runs on the phone. There is no account and no server.</li></ul>
 <h2>Video</h2><p>27 seconds, captions, no voice. Free to use when you write about the app.</p>{VID}<ul><li><a href="img/groggybye-demo.mp4">Vertical, 1080 x 1920</a></li><li><a href="img/groggybye-demo-wide.mp4">Wide, 1920 x 1080</a></li><li><a href="img/groggybye-whoop.mp4">For WHOOP owners, vertical</a></li><li><a href="img/groggybye-garmin.mp4">For Garmin owners, vertical</a></li><li><a href="img/groggybye-15s.mp4">15 seconds, vertical</a></li><li><a href="img/groggybye-6s.mp4">6 seconds, vertical</a></li><li><a href="img/groggybye-demo.gif">GIF of the demo night, 360 pixels wide</a></li></ul><h2>Images</h2><ul><li><a href="img/icon.webp">App icon</a></li><li><a href="img/morning-report.webp">Morning report screenshot</a></li><li><a href="img/screen-alarm.png">Alarm screen</a></li><li><a href="img/screen-devices.png">Devices screen</a></li><li><a href="img/screen-tracking.png">Tracking screen</a></li><li><a href="img/og.png">Wide image, 1200 x 630</a></li></ul>
 <p>GroggyBye is not affiliated with WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura or Apple.</p>''')
+LP=json.load(open('lang/pages.json'))
+LS={x['slug'] for x in LP}
+def low(h): return h if any(ord(c)>0x2fff for c in h) else h[0]+h[1:].lower() if h[0] not in '¿' else h[:2]+h[2:].lower()
+def lbody(x):
+    e=html.escape;o=[f"<h1>{e(x['title'].split(':',1)[1].strip())}</h1>"]
+    for n,b in enumerate(x['blocks']):
+        if len(b)==1: o.append(f'<p>{e(b[0])}</p>')
+        else:
+            o.append(f'<h2>{e(low(b[0]))}</h2>')
+            li=[l[2:] for l in b[1:] if l.startswith('- ')];ps=[l for l in b[1:] if not l.startswith('- ')]
+            o+= [f'<p>{e(l)}</p>' for l in ps]
+            if li: o.append('<ul>'+''.join(f'<li>{e(l)}</li>' for l in li)+'</ul>')
+        if n==1: o+=[CTA,VID]
+    return ''.join(o)
+for x in LP: page(x['slug'],x['title'],x['desc'],lbody(x))
+ALT=''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l,u in [('en',B),('x-default',B)]+[(x['slug'],B+x['slug']+'.html') for x in LP])
+LINKS='<p>'+' · '.join(['<a href="./" lang="en">English</a>']+[f'<a href="{x["slug"]}.html" lang="{x["slug"]}">{x["name"]}</a>' for x in LP])+'</p>'
 os.makedirs('docs',exist_ok=True)
 vm=f'<meta property="og:video" content="{B}img/groggybye-demo.mp4"><meta property="og:video:type" content="video/mp4"><meta property="og:video:width" content="1080"><meta property="og:video:height" content="1920">'
 for s,t,d,b,ld in P:
@@ -306,7 +323,7 @@ for s,t,d,b,ld in P:
     if s=='press': ld={'@context':'https://schema.org','@type':'VideoObject','name':'GroggyBye: light-sleep alarm demo','description':d,'thumbnailUrl':B+'img/poster.jpg','uploadDate':D,'duration':'PT27S','contentUrl':B+'img/groggybye-demo.mp4'}
     if s not in ('index','press'): ld={'@context':'https://schema.org','@graph':[{k:v for k,v in ld.items() if k!='@context'},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'GroggyBye','item':B},{'@type':'ListItem','position':2,'name':t,'item':u}]}]}
     e=html.escape
-    page_html=(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)}</title><meta name="description" content="{e(d)}"><link rel="canonical" href="{u}"><meta name="apple-itunes-app" content="app-id=6839351678"><meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(d)}"><meta property="og:image" content="{B}img/og.png">{vm if s in ('index','press') else ''}<meta property="og:url" content="{u}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="img/icon.webp"><style>{CSS}</style><script type="application/ld+json">{json.dumps(ld)}</script></head><body><header><a class="n" href="./">GroggyBye</a><a href="compatible-devices.html">Devices</a><a href="faq.html">FAQ</a><a href="press.html">Press</a><a href="{AS}">App Store</a></header><main>{b}</main><footer>Made by the developer of GroggyBye. <a href="https://flowengine.cloud/groggybye/privacy">Privacy</a> &middot; <a href="https://flowengine.cloud/groggybye/support">Support</a><br>Not a medical device. Not affiliated with WHOOP, Garmin, Polar, Wahoo, Oura or Apple.</footer></body></html>''')
+    page_html=(f'''<!doctype html><html lang="{s if s in LS else 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)}</title><meta name="description" content="{e(d)}"><link rel="canonical" href="{u}">{ALT if s in LS or s=="index" else ""}<meta name="apple-itunes-app" content="app-id=6839351678"><meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(d)}"><meta property="og:image" content="{B}img/og.png">{vm if s in ('index','press') else ''}<meta property="og:url" content="{u}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="img/icon.webp"><style>{CSS}</style><script type="application/ld+json">{json.dumps(ld)}</script></head><body><header><a class="n" href="./">GroggyBye</a><a href="compatible-devices.html">Devices</a><a href="faq.html">FAQ</a><a href="press.html">Press</a><a href="{AS}">App Store</a></header><main>{b}</main><footer>{LINKS if s in LS or s=="index" else ""}Made by the developer of GroggyBye. <a href="https://flowengine.cloud/groggybye/privacy">Privacy</a> &middot; <a href="https://flowengine.cloud/groggybye/support">Support</a><br>Not a medical device. Not affiliated with WHOOP, Garmin, Polar, Wahoo, Oura or Apple.</footer></body></html>''')
     open(f'docs/{s}.html','w').write(page_html)
 open('docs/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{B if s=="index" else B+s+".html"}</loc><lastmod>{D}</lastmod></url>' for s,*_ in P)+'</urlset>')
 open('docs/.nojekyll','w').write('')
