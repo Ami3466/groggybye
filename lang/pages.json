@@ -288,6 +288,54 @@
   ]
  },
  {
+  "slug": "pl",
+  "name": "Polski",
+  "title": "GroggyBye: budzik w lekkim śnie z WHOOP lub Garminem",
+  "desc": "GroggyBye odczytuje w nocy Twoje tętno i dzwoni, gdy śpisz lekko, w wybranym przez Ciebie przedziale czasu.",
+  "blocks": [
+   [
+    "GroggyBye odczytuje w nocy Twoje tętno i dzwoni, gdy śpisz lekko, w wybranym przez Ciebie przedziale czasu. Jeśli dobry moment się nie pojawi, zadzwoni o najpóźniejszej godzinie."
+   ],
+   [
+    "Wersja 1.0 jest darmowa. Bez subskrypcji, zakupów w aplikacji, reklam i konta. Aplikacja jest po angielsku."
+   ],
+   [
+    "CZEGO POTRZEBUJESZ",
+    "Urządzenia, które wysyła tętno przez standardowy Bluetooth:",
+    "- WHOOP: uruchom Heart Rate Broadcast w aplikacji WHOOP",
+    "- Garmin: włącz transmisję tętna w zegarku (modele z Bluetooth)",
+    "- Pasy na klatkę piersiową: Polar H10, Wahoo TICKR, COOSPO i podobne",
+    "- Opaski na ramię: Polar Verity Sense i podobne"
+   ],
+   [
+    "CO NIE DZIAŁA",
+    "Apple Watch nie jest jeszcze obsługiwany. Oura, Ultrahuman, RingConn, Samsung Galaxy Ring i Eight Sleep nie wysyłają tętna na żywo."
+   ],
+   [
+    "NIE MASZ URZĄDZENIA? WYPRÓBUJ DEMO",
+    "Otwórz Devices i stuknij \"Run a demo night\". Zobaczysz nagraną noc z budzikiem w około dwie i pół minuty."
+   ],
+   [
+    "JAK TO DZIAŁA",
+    "- Wybierz najwcześniejszą i najpóźniejszą godzinę pobudki.",
+    "- Aplikacja szacuje fazę snu na podstawie tętna, na Twoim iPhonie.",
+    "- Dzwoni w chwili lekkiego snu.",
+    "- O najpóźniejszej godzinie zawsze jest ustawiony alarm systemowy, nawet gdy urządzenie się rozłączy."
+   ],
+   [
+    "PRYWATNOŚĆ",
+    "Tętno i historia snu zostają na Twoim iPhonie."
+   ],
+   [
+    "WARTO WIEDZIEĆ",
+    "Odczytywanie tętna przez całą noc zużywa więcej baterii w iPhonie i w urządzeniu."
+   ],
+   [
+    "Fazy snu są szacunkowe i służą ogólnemu dobremu samopoczuciu. GroggyBye nie jest wyrobem medycznym. Aplikacja nie jest powiązana z WHOOP, Garmin, Polar, Wahoo, COOSPO, Oura, Ultrahuman, RingConn, Samsung, Eight Sleep ani Apple."
+   ]
+  ]
+ },
+ {
   "slug": "ja",
   "name": "日本語",
   "title": "GroggyBye: WHOOPやGarminの心拍で浅い眠りに起こす目覚まし",
