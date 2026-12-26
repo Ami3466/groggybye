@@ -27,11 +27,8 @@ Apple Watch and smart rings such as Oura do not work with it.
 
 - [Use a WHOOP as a light-sleep alarm on iPhone](https://ami3466.github.io/groggybye/whoop-light-sleep-alarm.html)
 - [Use a Garmin watch as a light-sleep alarm on iPhone](https://ami3466.github.io/groggybye/garmin-light-sleep-alarm.html)
-- [Can you sleep with a Polar H10?](https://ami3466.github.io/groggybye/polar-h10-sleep.html)
+- [Sleep with a Polar, Wahoo or COOSPO heart-rate strap](https://ami3466.github.io/groggybye/sleep-with-heart-rate-strap.html)
 - [iPhone apps that work with the Polar H10](https://ami3466.github.io/groggybye/iphone-apps-for-polar-h10.html)
-- [Can you use a Polar Verity Sense for sleep?](https://ami3466.github.io/groggybye/polar-verity-sense-sleep.html)
-- [Can you sleep with a COOSPO heart rate monitor?](https://ami3466.github.io/groggybye/coospo-heart-rate-monitor-sleep.html)
-- [Can you sleep with a Wahoo TICKR?](https://ami3466.github.io/groggybye/wahoo-tickr-sleep.html)
 - [Garmin HRM 600 not connecting to an iPhone app](https://ami3466.github.io/groggybye/garmin-hrm-600-iphone-app.html)
 - [Which wearables broadcast heart rate over Bluetooth?](https://ami3466.github.io/groggybye/compatible-devices.html)
 - [WHOOP Heart Rate Broadcast not working: what to check](https://ami3466.github.io/groggybye/whoop-heart-rate-broadcast-not-working.html)
@@ -53,8 +50,7 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [Does the Xiaomi Smart Band have a smart alarm?](https://ami3466.github.io/groggybye/xiaomi-smart-band-smart-alarm.html)
 - [Does the Amazfit Helio Strap have a smart alarm?](https://ami3466.github.io/groggybye/amazfit-helio-strap-smart-alarm.html)
 - [Smart alarms on WHOOP, Garmin Cirqa, Fitbit Air and other screenless bands](https://ami3466.github.io/groggybye/screenless-bands-smart-alarm.html)
-- [Light-sleep alarm apps, by what you own](https://ami3466.github.io/groggybye/light-sleep-alarm-apps.html)
-- [Sleep Cycle, AutoSleep, Pillow, RISE and GroggyBye compared](https://ami3466.github.io/groggybye/smart-alarm-apps-compared.html)
+- [iPhone apps that wake you in light sleep, compared](https://ami3466.github.io/groggybye/smart-alarm-apps-compared.html)
 
 ### Alarm problems
 
@@ -66,9 +62,7 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [Garmin alarm not going off: what to check](https://ami3466.github.io/groggybye/garmin-alarm-not-waking-you.html)
 - [Garmin Smart Wake never goes off early?](https://ami3466.github.io/groggybye/garmin-smart-wake-not-working.html)
 - [Set a Garmin alarm from your phone](https://ami3466.github.io/groggybye/set-garmin-alarm-from-phone.html)
-- [iPhone alarm not going off: what to check](https://ami3466.github.io/groggybye/iphone-alarm-not-going-off.html)
-- [iPhone alarm too quiet, or getting quieter](https://ami3466.github.io/groggybye/iphone-alarm-too-quiet.html)
-- [Does an iPhone alarm sound in silent mode?](https://ami3466.github.io/groggybye/iphone-alarm-silent-mode.html)
+- [iPhone alarm not going off, or too quiet: what to check](https://ami3466.github.io/groggybye/iphone-alarm-not-going-off.html)
 - [WHOOP alarm not waking you up: what to try](https://ami3466.github.io/groggybye/whoop-alarm-not-waking-you.html)
 
 ### Sleep and waking up
