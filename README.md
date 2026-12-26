@@ -48,6 +48,7 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [Does the Apple Watch alarm wake you in light sleep?](https://ami3466.github.io/groggybye/apple-watch-light-sleep-alarm.html)
 - [Does the Oura Ring have a smart alarm?](https://ami3466.github.io/groggybye/oura-smart-alarm.html)
 - [Does the Polar Loop have an alarm?](https://ami3466.github.io/groggybye/polar-loop-alarm.html)
+- [Does the Galaxy Watch have a smart alarm?](https://ami3466.github.io/groggybye/galaxy-watch-smart-alarm.html)
 - [Huawei Watch smart alarm and TruSleep](https://ami3466.github.io/groggybye/huawei-watch-smart-alarm.html)
 - [Does the Xiaomi Smart Band have a smart alarm?](https://ami3466.github.io/groggybye/xiaomi-smart-band-smart-alarm.html)
 - [Does the Amazfit Helio Strap have a smart alarm?](https://ami3466.github.io/groggybye/amazfit-helio-strap-smart-alarm.html)
@@ -66,6 +67,7 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [Garmin Smart Wake never goes off early?](https://ami3466.github.io/groggybye/garmin-smart-wake-not-working.html)
 - [Set a Garmin alarm from your phone](https://ami3466.github.io/groggybye/set-garmin-alarm-from-phone.html)
 - [iPhone alarm not going off: what to check](https://ami3466.github.io/groggybye/iphone-alarm-not-going-off.html)
+- [iPhone alarm too quiet, or getting quieter](https://ami3466.github.io/groggybye/iphone-alarm-too-quiet.html)
 - [Does an iPhone alarm sound in silent mode?](https://ami3466.github.io/groggybye/iphone-alarm-silent-mode.html)
 - [WHOOP alarm not waking you up: what to try](https://ami3466.github.io/groggybye/whoop-alarm-not-waking-you.html)
 
@@ -80,6 +82,7 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [What is the best alarm sound to wake up to?](https://ami3466.github.io/groggybye/best-alarm-sound-to-wake-up-to.html)
 - [How long should a nap be?](https://ami3466.github.io/groggybye/nap-length-alarm.html)
 - [How to wake up less groggy](https://ami3466.github.io/groggybye/wake-up-less-groggy.html)
+- [Why you wake up tired after 8 hours](https://ami3466.github.io/groggybye/wake-up-tired-after-8-hours.html)
 
 ## Feedback
 
