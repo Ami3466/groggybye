@@ -53,7 +53,7 @@ page('compatible-devices','Which wearables broadcast heart rate over Bluetooth?'
 <tr><td>Polar Verity Sense and similar arm bands</td><td>Yes</td><td>Switch it to heart-rate mode. Often more comfortable for sleep than a chest strap</td></tr>
 <tr><td>Oura, Ultrahuman, RingConn, Samsung Galaxy Ring</td><td>No</td><td>They sync to their own app and do not broadcast live heart rate</td></tr>
 <tr><td>Eight Sleep</td><td>No</td><td>Data stays in its own app</td></tr>
-<tr><td>Apple Watch</td><td>Not with GroggyBye yet</td><td>It does not broadcast by itself</td></tr></table>
+<tr><td>Apple Watch</td><td>Not with GroggyBye yet</td><td>It does not broadcast by itself <a href="apple-watch-broadcast-heart-rate.html">Apps that add broadcasting</a></td></tr></table>
 <h2>How to test yours</h2><p>Turn on broadcast, then open GroggyBye, go to <strong>Devices</strong> and tap <strong>Scan for wearable</strong>. If it is listed, it works.</p>
 <p>Have a device that works and is not here? <a href="https://github.com/Ami3466/groggybye/issues">Tell us on GitHub</a>.</p>{CTA}''')
 page('does-light-sleep-alarm-work','Does waking up in light sleep help? What the studies say','Waking from deep sleep is linked to more grogginess, but proof that smart alarms help is thin. A short, honest summary.',f'''<h1>Does waking up in light sleep help? What the studies say</h1>
