@@ -33,6 +33,7 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [WHOOP Heart Rate Broadcast not working: what to check](https://ami3466.github.io/groggybye/whoop-heart-rate-broadcast-not-working.html)
 - [Broadcast heart rate from a Garmin, by model](https://ami3466.github.io/groggybye/garmin-broadcast-heart-rate.html)
 - [Broadcast heart rate from a Polar, Suunto or COROS watch](https://ami3466.github.io/groggybye/polar-suunto-coros-broadcast-heart-rate.html)
+- [Can an Apple Watch broadcast heart rate?](https://ami3466.github.io/groggybye/apple-watch-broadcast-heart-rate.html)
 
 ### Smart alarms by brand
 
