@@ -53,6 +53,8 @@ Apple Watch and smart rings such as Oura do not work with it.
 
 ### Alarm problems
 
+- [Garmin Cirqa alarm: set it, stop it, and why it goes off twice](https://ami3466.github.io/groggybye/garmin-cirqa-alarm.html)
+- [Fitbit Air alarm: how to set it, stop it and fix it](https://ami3466.github.io/groggybye/fitbit-air-alarm.html)
 - [iPhone sleep alarm vs regular alarm](https://ami3466.github.io/groggybye/iphone-sleep-alarm-vs-regular-alarm.html)
 - [Alarms that will not wake your partner](https://ami3466.github.io/groggybye/alarm-that-wont-wake-your-partner.html)
 - [GroggyBye questions and answers](https://ami3466.github.io/groggybye/faq.html)
