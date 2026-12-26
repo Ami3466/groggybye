@@ -66,6 +66,8 @@ Apple Watch and smart rings such as Oura do not work with it.
 - [Is a sleep cycle really 90 minutes?](https://ami3466.github.io/groggybye/sleep-cycle-90-minutes.html)
 - [Is it bad to wake up in REM or deep sleep?](https://ami3466.github.io/groggybye/waking-up-in-rem-or-deep-sleep.html)
 - [How long does sleep inertia last?](https://ami3466.github.io/groggybye/how-long-does-sleep-inertia-last.html)
+- [Is it bad to snooze your alarm?](https://ami3466.github.io/groggybye/is-it-bad-to-snooze-your-alarm.html)
+- [What is the best alarm sound to wake up to?](https://ami3466.github.io/groggybye/best-alarm-sound-to-wake-up-to.html)
 - [How long should a nap be?](https://ami3466.github.io/groggybye/nap-length-alarm.html)
 - [How to wake up less groggy](https://ami3466.github.io/groggybye/wake-up-less-groggy.html)
 
