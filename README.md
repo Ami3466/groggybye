@@ -51,6 +51,8 @@ Apple Watch and smart rings such as Oura do not work with it.
 
 ### Alarm problems
 
+- [iPhone sleep alarm vs regular alarm](https://ami3466.github.io/groggybye/iphone-sleep-alarm-vs-regular-alarm.html)
+- [Alarms that will not wake your partner](https://ami3466.github.io/groggybye/alarm-that-wont-wake-your-partner.html)
 - [GroggyBye questions and answers](https://ami3466.github.io/groggybye/faq.html)
 - [Garmin alarm not going off: what to check](https://ami3466.github.io/groggybye/garmin-alarm-not-waking-you.html)
 - [iPhone alarm not going off: what to check](https://ami3466.github.io/groggybye/iphone-alarm-not-going-off.html)
