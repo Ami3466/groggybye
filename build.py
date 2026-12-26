@@ -307,7 +307,7 @@ def low(h):
     h=_re.sub(r'(\? )(\w)',lambda m:m[1]+m[2].upper(),h)
     return h.replace('Kein gerät? Teste die demo','Kein Gerät? Teste die Demo')
 def lbody(x):
-    e=html.escape;o=[f"<h1>{e(x['title'].split(':',1)[1].strip())}</h1>"]
+    e=html.escape;_h=x['title'].split(':',1)[1].strip();o=[f"<h1>{e(_h[0].upper()+_h[1:])}</h1>"]
     for n,b in enumerate(x['blocks']):
         if len(b)==1: o.append(f'<p>{e(b[0])}</p>')
         else:
