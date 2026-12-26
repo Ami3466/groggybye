@@ -37,6 +37,7 @@ Apple Watch and smart rings such as Oura do not work with it.
 
 ### Smart alarms by brand
 
+- [Which watches, bands and rings have a smart alarm?](https://ami3466.github.io/groggybye/which-wearables-have-a-smart-alarm.html)
 - [Does WHOOP have a smart alarm?](https://ami3466.github.io/groggybye/whoop-smart-alarm.html)
 - [Which Garmin watches have a smart wake alarm?](https://ami3466.github.io/groggybye/garmin-smart-wake.html)
 - [Fitbit Smart Wake: how it works](https://ami3466.github.io/groggybye/fitbit-smart-wake.html)
